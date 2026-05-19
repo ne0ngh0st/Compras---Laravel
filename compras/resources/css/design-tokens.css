@@ -1,0 +1,52 @@
+:root {
+  /* Superfícies */
+  --compras-bg-page:        #eef1f6;
+  --compras-bg-subtle:      #e4e9f2;
+  --compras-surface:        #ffffff;
+  --compras-surface-raised: #f7f9fc;
+  --compras-border:         #d5dde8;
+  --compras-border-strong:  #b8c4d4;
+
+  /* Texto */
+  --compras-text:           #1e293b;
+  --compras-text-muted:     #64748b;
+  --compras-text-inverse:   #f8fafc;
+
+  /* Marca — azul-acinzentado corporativo */
+  --compras-primary:        #5a7a94;
+  --compras-primary-hover:  #4a6578;
+  --compras-primary-muted:  #c5d4e0;
+  --compras-on-primary:     #f8fafc;
+
+  /* Acento — sage pastel */
+  --compras-accent:         #8eb3a8;
+  --compras-accent-hover:   #7a9e94;
+  --compras-accent-bg:      #e4f0ec;
+  --compras-on-accent:      #1a332b;
+
+  /* Estados semânticos */
+  --compras-success-bg:     #d4eddf;
+  --compras-success-fg:     #14532d;
+  --compras-success-border: #a8d4b8;
+
+  --compras-warning-bg:     #fff1d6;
+  --compras-warning-fg:     #7c4a00;
+  --compras-warning-border: #f5d48a;
+
+  --compras-danger-bg:      #fde2e7;
+  --compras-danger-fg:      #8f1d35;
+  --compras-danger-border:  #f5b5c1;
+
+  --compras-info-bg:        #e0ebf7;
+  --compras-info-fg:        #1e3a5f;
+  --compras-info-border:    #b8cce8;
+
+  /* Foco e overlay */
+  --compras-ring:           #5a7a94;
+  --compras-ring-offset:    #ffffff;
+  --compras-scrim:          rgb(30 41 59 / 0.35);
+
+  /* Cabeçalho de página */
+  --compras-page-heading-bg: #3d5166;
+  --compras-page-heading-fg: #f8fafc;
+}
